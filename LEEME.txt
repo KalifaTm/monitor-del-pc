@@ -1,0 +1,27 @@
+﻿MONITOR DEL PC
+
+Necesita Windows 10 u 11 de 64 bits. No hay que instalar nada más.
+
+1. Copia la carpeta MonitorPC donde quieras (disco o USB).
+2. Abre MonitorPC.exe. La primera vez pregunta:
+   - Sí: mira qué piezas tiene el equipo (procesador, placa y gráfica NVIDIA,
+     AMD o Intel) y pone lo que le falte: el arranque con Windows, el
+     controlador de sensores y, si la gráfica no tiene driver, el de Windows
+     Update. Al acabar enseña qué funciona. Windows pide permiso de
+     administrador una vez.
+   - No: se abre sin instalar nada. Faltarán esos sensores y los FPS.
+
+Si mueves la carpeta después de instalarlo, abre Instalar.bat desde el sitio
+nuevo. Para quitarlo, abre Desinstalar.bat y borra la carpeta.
+
+Todo lo que guarda está en la carpeta "datos": borrarla es empezar de cero, y
+copiarla es llevarte tu historial. No la compartas: lleva nombres de archivos,
+programas y partidas tuyas.
+
+Al cerrar la ventana sigue vigilando con un gasto mínimo. Para apagarlo del
+todo: sección Avisos, "Apagarlo del todo".
+
+Herramientas de terceros incluidas: PresentMon (Intel), smartctl
+(smartmontools), DiskSpd (Microsoft), LibreHardwareMonitorLib y PawnIO.
+Cada uno tiene su licencia: están en la carpeta «licencias». Monitor del PC
+va con licencia MIT (archivo LICENSE).

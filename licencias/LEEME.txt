@@ -1,0 +1,41 @@
+﻿LICENCIAS
+
+Monitor del PC (MonitorPC.exe, modulos, web): licencia MIT, en el archivo LICENSE
+de la carpeta principal.
+
+Programas de terceros que van en la carpeta herramientas. Cada uno es de sus autores,
+se reparte sin cambios y con su propia licencia (el texto está en esta carpeta).
+Su código fuente está en la dirección de cada uno.
+
+herramientas\lhm\LibreHardwareMonitorLib.dll
+  MPL-2.0  LibreHardwareMonitor-MPL-2.0.txt
+  https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+herramientas\lhm\BlackSharp.Core.dll
+  MPL-2.0  BlackSharp-MPL-2.0.txt
+  https://github.com/Blacktempel/BlackSharp
+herramientas\lhm\DiskInfoToolkit.dll
+  MPL-2.0  DiskInfoToolkit-MPL-2.0.txt
+  https://github.com/Blacktempel/DiskInfoToolkit
+herramientas\lhm\RAMSPDToolkit-NDD.dll
+  MPL-2.0  RAMSPDToolkit-MPL-2.0.txt
+  https://github.com/Blacktempel/RAMSPDToolkit
+herramientas\lhm\HidSharp.dll
+  Apache-2.0  HidSharp-Apache-2.0.txt
+  https://github.com/IntergatedCircuits/HidSharp
+herramientas\lhm\System.Buffers.dll, System.Memory.dll, System.Numerics.Vectors.dll,
+System.Runtime.CompilerServices.Unsafe.dll
+  MIT  dotnet-System-MIT.txt
+  https://github.com/dotnet/runtime
+herramientas\PawnIO_setup.exe (instalador del controlador PawnIO)
+  controlador: GPL-2.0  PawnIO-GPL-2.0.txt  https://github.com/namazso/PawnIO
+  módulos: LGPL-2.1  PawnIO-Modules-LGPL-2.1.txt  https://github.com/namazso/PawnIO.Modules
+  instalador: https://github.com/namazso/PawnIO.Setup
+herramientas\PresentMon.exe
+  MIT  PresentMon-MIT.txt
+  https://github.com/GameTechDev/PresentMon
+herramientas\smartctl.exe y drivedb.h (smartmontools)
+  GPL-2.0  smartmontools-GPL-2.0.txt
+  https://www.smartmontools.org  y  https://github.com/smartmontools/smartmontools
+herramientas\diskspd.exe
+  MIT  DiskSpd-MIT.txt
+  https://github.com/microsoft/diskspd
